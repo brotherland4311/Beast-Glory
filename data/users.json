@@ -1,0 +1,42 @@
+{
+  "admin": {
+    "password": "e57fafc31468268aa0cbac869ed5aa61558fc1f1e1dca9496573f7e1b157aa66",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797237067.9697464
+  },
+  "guest_5775cbb129b85814e5662357": {
+    "password": "",
+    "is_admin": false,
+    "credits": 5000000000000000000,
+    "guilds": [],
+    "created": 1797237067.9701796,
+    "is_guest": true
+  },
+  "guest_44a8ff3beb7d9442b1433465": {
+    "password": "",
+    "is_admin": false,
+    "credits": 499999999999997,
+    "guilds": [
+      {
+        "guild_id": "3042326569",
+        "clan_id": "3042326569",
+        "count": 1,
+        "region": "BD",
+        "at": 1797239508.0311804,
+        "credits_charged": 1
+      },
+      {
+        "guild_id": "3042326569",
+        "clan_id": "3042326569",
+        "count": 2,
+        "region": "BD",
+        "at": 1797239759.5136023,
+        "credits_charged": 2
+      }
+    ],
+    "created": 1797237067.9799128,
+    "is_guest": true
+  }
+}
